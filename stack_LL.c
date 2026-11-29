@@ -13,14 +13,15 @@ void push(int value){
     
         newNode->data= value;
         newNode->next = top;
+        top = newNode;
     
 }
 
 
-int pop(){
+void pop(){
     if (top == NULL){
         printf("its empty\n");
-        return -1;
+        
     }
 
     else{
@@ -35,7 +36,7 @@ int pop(){
 void Display (){
     struct node *temp = top ;
 
-    for (temp = top; temp->next = NULL ; temp = temp=temp->next ){
+    for (temp = top; temp != NULL ;temp=temp->next ){
         printf("%d\t", temp->data);
     }
 }
