@@ -38,3 +38,10 @@ void diplay(){
         printf("\n");
     }
 }
+
+
+
+void main(){
+
+    stack = malloc(max*sizeof(int));
+}
