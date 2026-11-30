@@ -12,3 +12,14 @@ first = $2
 last = $3
 
 sed -n "${first},${last}p" "$filename"     #sed → A Linux command used to process and manipulate text.
+
+
+#!/bin/bash
+
+word=$1
+shift
+
+for file in "$@"
+do
+    sed -i "${word}d" "$file"
+done
